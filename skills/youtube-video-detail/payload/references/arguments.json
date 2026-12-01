@@ -1,0 +1,53 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "video_id",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "视频ID",
+      "descriptionEn": "Video ID",
+      "example": "oaSNBz4qMQY",
+      "schema": {
+        "type": "string",
+        "minLength": 11,
+        "maxLength": 11,
+        "description": "视频ID/Video ID",
+        "title": "Video Id"
+      }
+    },
+    {
+      "name": "language_code",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "语言代码（如zh-CN, en-US等）",
+      "descriptionEn": "Language code",
+      "example": "zh-CN",
+      "schema": {
+        "type": "string",
+        "description": "语言代码（如zh-CN, en-US等）/Language code",
+        "default": "zh-CN",
+        "title": "Language Code"
+      }
+    },
+    {
+      "name": "need_format",
+      "in": "query",
+      "required": false,
+      "type": "boolean",
+      "descriptionZh": "是否需要清洗数据，提取关键内容，移除冗余数据",
+      "descriptionEn": "Whether to clean and format the data",
+      "example": "",
+      "schema": {
+        "type": "boolean",
+        "description": "是否需要清洗数据，提取关键内容，移除冗余数据/Whether to clean and format the data",
+        "default": true,
+        "title": "Need Format"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
